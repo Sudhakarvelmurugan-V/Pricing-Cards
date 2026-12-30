@@ -170,7 +170,7 @@ https://www.linkedin.com/in/sudhakar-v612
 
 - 🐙 GitHub Repository:
 
-
+https://github.com/Sudhakarvelmurugan-V/Pricing-Cards
 
 - 🌍 Live Demo:
 
