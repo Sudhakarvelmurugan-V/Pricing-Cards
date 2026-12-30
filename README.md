@@ -168,8 +168,13 @@ https://www.linkedin.com/in/sudhakar-v612
 
 ## 🔗 Project Links
 
-- 🐙 **GitHub Repository:** [Add Your GitHub Repository Link](YOUR_GITHUB_REPOSITORY_URL)
-- 🌍 **Live Demo:** [Add Your Netlify Live URL](YOUR_NETLIFY_URL)
+- 🐙 GitHub Repository:
+
+
+
+- 🌍 Live Demo:
+
+https://pricing-cards-00.vercel.app/
 
 ## 🎯 Learning Outcome
 
